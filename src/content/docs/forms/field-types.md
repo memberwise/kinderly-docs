@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-Components in the builder palette are grouped into five categories. Some are marked **PRO** and need a paid plan — see [Plans](/billing/plans/).
+The **Fields** tab of the builder palette groups components into five categories. The ones marked *(Bloom+)* below need the Bloom plan or above, and show a lock on the Sprout plan — see [Plans](/billing/plans/). Questions you've saved for reuse live on the **My Components** tab; see [Reusing questions](/forms/building-a-form/#reuse-questions-with-my-components).
 
 ## Structure
 
@@ -16,7 +16,7 @@ These shape the form. None of them ask the family a question.
 | **Label** | A bold heading. | Breaking a long form into readable chunks — "Emergency Contact", "Medical Information" |
 | **Description** | A block of descriptive text. | Explaining why you're asking, or what to have to hand |
 | **Separator** | A horizontal divider. | A visual breath between groups of questions |
-| **Section** *(PRO)* | A named group that fields can be assigned to. | Genuinely long forms where you want collapsible structure rather than just headings |
+| **Section** *(Bloom+)* | A named group that fields can be assigned to. | Genuinely long forms where you want collapsible structure rather than just headings |
 
 :::tip[Labels and separators cost nothing and help enormously]
 A 30-field wall of inputs feels endless. The same 30 fields under four headings with dividers feels like four short forms. This is the cheapest improvement you can make.
@@ -30,6 +30,9 @@ A 30-field wall of inputs feels endless. The same 30 fields under four headings 
 | **Long answer** | Multi-line text box. | For "tell us about your child's routine" — anything needing more than a line |
 | **Email** | Email address. | Validates the format, and shows a keyboard with `@` on phones |
 | **Phone** | Phone number. | Brings up the number pad on phones |
+| **Address** *(Bloom+)* | Street, apartment or unit, city, state and ZIP. | Suggests real US addresses as the family types; picking one fills in every part. See [Address](#address) below |
+| **Number** | A number, with an optional minimum, maximum, decimal places and unit ("hours"). | Hours per week, number of children |
+| **Currency** | A dollar amount, shown as $0.00. | A deposit or tuition amount the family tells you |
 | **URL** | Web address. | Rarely needed on family forms |
 
 :::tip[Use the right input type, not just Text]
@@ -44,7 +47,27 @@ Email and Phone aren't only about validation — they change the on-screen keybo
 | **Choice** | Radio buttons; pick exactly one. | 2–5 options, where seeing them all at once helps |
 | **Dropdown** | A select menu; pick one. | 6+ options, where radio buttons would flood the page |
 
+| **Yes / No** | Two buttons, with an optional follow-up question when they answer Yes (or No). | "Any special needs?" then "Please tell us more" |
+| **Rating** | Stars, a 1–5 or 1–10 scale with end labels, or *Strongly disagree … Strongly agree*. | Parent satisfaction surveys |
+| **Consents** | Several statements, each with its own checkbox. Add the statements under **Statements**. Turn on **Every statement must be agreed to** when none can be declined. | Photo release, sunscreen, field trips on one question |
+
 The rule of thumb: **Choice** when you want the options visible, **Dropdown** when the list is long enough that showing it all is noise.
+
+## Family & health
+
+Questions with several parts, built for what centers ask on every enrollment. Each one fills Manage records from a packet in one click (see [Other one-click fills](/actions/parameter-binding/#other-one-click-fills)).
+
+| Component | What the family fills in | Notes |
+|---|---|---|
+| **Name** | First and last name, and optionally middle name and what they go by. | Fills first and last name on Add or Update Child, Guardian or Staff |
+| **Contacts** *(Bloom+)* | One card per person: name, relationship, phone, **Can pick up**, **Emergency contact**. | Adds each one as a pickup or emergency contact |
+| **Doctor** | Name, practice, phone and office address. | Use it twice for a doctor and a dentist |
+| **Allergies** *(Bloom+)* | One row per allergy: allergic to, severity, reaction, what to do. | Adds each allergy to the child |
+| **Medications** *(Bloom+)* | One row per medication: name, dose, when to give it, what it's for. | |
+| **Shots** *(Bloom+)* | One row per dose: vaccine and date given. | Pair it with an **Upload doc** for the record itself |
+| **Schedule** *(Bloom+)* | Days of the week, each with drop-off and pickup times. A link copies the first day's times to the rest. | Weekends and times can be turned off |
+
+The lists (Contacts, Allergies, Medications, Shots) start with one row and an **Add another** button. In the field's settings you can set the fewest and most rows and rename the button. A list that's required needs at least one row; a row has to be complete before the form can be sent.
 
 ## Date & time
 
@@ -63,14 +86,28 @@ Pick the narrowest component that fits. Asking for a time alongside a birth date
 | Component | What it does | Notes |
 |---|---|---|
 | **Signature** | The family draws a signature with finger or mouse. | Works on touch and desktop |
+| **Initials** | A small pad for initials. | "Initial to confirm you've read the handbook" |
+| **Add another** *(Bloom+)* | A list with columns you choose: text, date, time, phone, email, number or checkbox. | Siblings, other adults in the home, previous child care. Name the button "Add another sibling" and each row is labeled *Sibling 1*, *Sibling 2* |
 | **Image** | Displays a static image inside the form. | Not an upload — this is *you* showing *them* something, like a site map or a uniform example |
-| **Upload image** *(PRO)* | The family uploads a photo. | Immunisation records, a photo of the child |
-| **Upload doc** *(PRO)* | The family uploads a document or a photo of one. | Custody paperwork, court orders |
+| **Upload image** *(Bloom+)* | The family uploads a photo. | Immunisation records, a photo of the child |
+| **Upload doc** *(Bloom+)* | The family uploads a document or a photo of one. | Custody paperwork, court orders |
 | **Legal** | A block of legal or consent text the family has to acknowledge. | Photo release, terms of enrollment |
-| **Payment** *(PRO)* | Collect a payment inline. | Registration fee, deposit |
+| **Payment** *(Bloom+)* | Collect a payment inline. | Registration fee, deposit |
 
 :::caution[Image and Upload image are opposites]
 **Image** displays a picture you've chosen. **Upload image** asks the family for one. The names are similar and picking the wrong one is a common mistake — if you're expecting immunization records back and getting nothing, check which one you used.
+:::
+
+## Address
+
+An **Address** field asks for a whole address in one question: street, apartment or unit, city, state and ZIP. As the family types the street, it suggests matching US addresses. Picking one fills in the rest, and every part stays editable. The family can also ignore the suggestions and type the address themselves.
+
+The family can leave an optional Address blank. Once they start one, they have to finish the street, city, state and ZIP before they can submit.
+
+In responses you see the address on one line. In a packet, an Address question can fill a child's, guardian's or staff member's address in one click (see [Fill an address in one click](/actions/parameter-binding/#fill-an-address-in-one-click)). On a PDF you can map the whole address to one box, or each part (street, city, state, ZIP) to its own box.
+
+:::tip[Use Address, not four Text fields]
+Separate street, city, state and ZIP text fields work, but families mistype them, and each one has to be bound on its own. The Address field gets a real address from a suggestion and hands every part to your actions at once.
 :::
 
 ## Choosing between Legal and Checkbox

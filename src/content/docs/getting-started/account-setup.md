@@ -51,6 +51,8 @@ An expired card means a failed renewal, and a failed renewal eventually means dr
 
 Settings covers *your account*. Details about the center itself — name, address, opening hours, ratios, allergies and immunization lists, custom fields — live under **[Manage → Settings](/manage/settings/)**.
 
+Running a home daycare? Set **[Type of Program](/manage/settings/#type-of-program)** to **A home daycare** there and Manage drops the classroom, staff and payroll screens you don't need.
+
 Worth doing early: those settings shape [children's records](/manage/children/), [classroom ratios](/manage/classrooms/) and what appears on your [Grow website](/grow/overview/).
 
 ## Deleting your account

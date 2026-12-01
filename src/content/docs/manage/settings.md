@@ -27,11 +27,24 @@ Every step is optional. Links to the full editors open in a new tab, so the wiza
 
 ### Bloom steps
 
-Some steps are marked **Bloom**: adding a [map](/grow/page-sections/#contact) to your website, your own colors and domain, handing out documents automatically, the [Food Program](/manage/food-program/), [adding children from paper forms](/manage/scan-documents/), a virtual tour and daily digest, and your funding matches. On a paid plan they're ordinary steps. On the free plan each one shows a preview built from what you've already entered (your map uses your address), and **Upgrade to Bloom** opens checkout right there and brings you back to the same step. Skipping a Bloom step never stops you finishing setup.
+Some steps are marked **Bloom**: adding a [map](/grow/page-sections/#contact) to your website, your own colors and domain, handing out documents automatically, the [Food Program](/manage/food-program/), [adding children from paper forms](/manage/scan-documents/), importing your roster from a spreadsheet, a virtual tour and daily digest, and your funding matches. On a paid plan they're ordinary steps. On the free plan each one shows a preview built from what you've already entered (your map uses your address), and **Upgrade to Bloom** opens checkout right there and brings you back to the same step. Skipping a Bloom step never stops you finishing setup.
 
 ### Setup checklist
 
 Until the main steps are done, a **Setup checklist** sits at the top of the dashboard and the Manage overview. Each item opens the wizard at that step. **Hide** tucks it away on that browser. In your first week we also send up to three short emails pointing at what's left.
+
+## Type of Program
+
+Choose **A child care center** or **A home daycare**. You pick one at signup, and you can change it here any time.
+
+A home daycare gets a simpler Manage:
+
+- **Classrooms**, **Staff**, **Scheduling**, **Payroll** and **Lobby Display** are hidden from the menu.
+- Your children share one room, so the Teachers app opens straight to your roster for check-in. Children you add go in that room automatically.
+- Ratio alerts are off, so you aren't warned all day for not clocking in.
+- Setup skips the center-only steps: the map, colors and domain, handing out documents automatically, the virtual tour and funding matches. Your website and the inquiry pipeline move together under **Grow**.
+
+Switching never deletes anything. If you hire staff or open a second room, switch to **A child care center** and everything is where you left it. Ratio alerts come back on when you switch.
 
 ## Center Information
 

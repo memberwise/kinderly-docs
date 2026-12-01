@@ -1,0 +1,13 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: K
+    - text: Kinderly Sales
+  - generic [ref=e5]:
+    - text: Email
+    - textbox "Email" [active] [ref=e6]
+  - generic [ref=e7]:
+    - text: Password
+    - textbox "Password" [ref=e8]
+  - alert [ref=e9]
+  - button "Sign in" [ref=e10] [cursor=pointer]
+  - generic [ref=e11]: Forgot it? Ask an admin to reset it under Team.

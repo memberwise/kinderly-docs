@@ -21,7 +21,7 @@ The builder has three panes.
 
 ![The form builder with the components palette on the left, the canvas in the middle, and the properties pane on the right](../../../assets/screenshots/form-builder-overview.png)
 
-- **Components** (left) — the palette. Drag a tile onto the canvas to add it.
+- **Components** (left) — the palette. On the **Fields** tab, drag a tile onto the canvas to add it. The **My Components** tab holds questions your team saved to reuse.
 - **The canvas** (middle) — your form, in order. This is the running order families will see.
 - **Properties** (right) — settings for whichever component is selected. It says "Nothing selected" until you click something.
 
@@ -36,6 +36,7 @@ The builder does not autosave every keystroke. If the header button says **Save*
 - **Add** — drag a tile from the palette onto the canvas, dropping it where you want it.
 - **Reorder** — drag a component by the grip handle on its left edge. Or hover it and use the **↑ / ↓** buttons.
 - **Duplicate** — hover the component and click the copy icon. Much faster than rebuilding a field you've already configured.
+- **Save for reuse** — hover and click the bookmark icon to save it to **My Components**. See below.
 - **Delete** — hover and click the bin icon.
 
 :::tip[Duplicate your fiddliest field]
@@ -91,6 +92,24 @@ Families abandon long forms. Hiding the follow-up questions behind their trigger
 
 :::caution[Rules point backwards, not forwards]
 Base a rule on a field that appears *earlier* in the form. If the field it depends on hasn't been answered yet, the rule can't evaluate sensibly.
+:::
+
+## Reuse questions with My Components
+
+Most centers ask the same things on several forms: an emergency contact, a medical section, a photo release. Build one once, then save it:
+
+1. Hover the question on the canvas and click the **bookmark** icon (**Save to My Components**). Saving a section saves every question in it.
+2. Give it a **name**, and optionally a **folder** ("Medical", "Enrollment"), some **tags** ("allergies", "intake") and a short description.
+3. On any form, open the palette's **My Components** tab and click the component. It's added after the question you have selected, or at the end of the form.
+
+The tab also has **Starters**, ready-made components every team gets: About the child, Parent or guardian, Emergency contacts and pickups, Health and medical, Immunizations, Permissions, Schedule request, Handbook acknowledgment and a Parent feedback survey. Click one to add it, then edit it like anything else on the form.
+
+On the **My Components** tab you can search by name, folder or tag, click tags to narrow the list, and collapse folders. The **⋯** menu on a component renames it, moves it to another folder or changes its tags. The pencil next to a folder renames the folder, and every component in it moves along. Everyone on your team shares the same library.
+
+Each form gets its own copy. Editing or deleting a saved component never changes a form that already uses it. "Show only when" rules between questions inside the component come along with it. A rule that depends on a question outside the component is dropped, so the copy always shows.
+
+:::note[Bloom+ fields stay Bloom+]
+A saved component that contains a Bloom+ field (a section, an Address, an upload or a payment) shows a lock on the Sprout plan and can't be added until you upgrade.
 :::
 
 ## 5. Preview before you send
