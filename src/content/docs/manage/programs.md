@@ -9,6 +9,21 @@ A program is something a family enrolls in — Full Day Preschool, Before & Afte
 
 **Manage → Programs** shows every program as a card: what it collects each billing cycle, when it next bills, and who's enrolled. **New program** creates one.
 
+## Creating a program
+
+**New program** walks you through five steps. Nothing is saved until you press **Create program** on the last one, and everything can be changed afterwards from the program's page.
+
+1. **Program**: start from a template (full-time care, part-time care, before & after school, summer camp, drop-in by the hour, daily rate) or from scratch, and name it. A template fills in the usual fees and a billing schedule, but never prices: you enter every amount.
+2. **Fees**: what each enrolled child is charged. Each fee is recurring (per cycle, per day or per hour), one-time, or a discount. One tap adds a registration fee, supply fee, meals or a sibling discount.
+3. **Children**: pick children already in Kinderly, or add a new child with the parent you'll bill. Kinderly warns if the new child looks like one you already have. Children without a [billing account](/manage/billing/) are marked, and you can have Kinderly set one up for each: a child joins their family's open account if it has one, or gets a new account with their parent responsible for 100%. A child with no parent on file can't get one, so they're listed at the end.
+4. **Pricing**: anything different for particular children. For each child you can:
+   - bill a program fee at a **custom amount** (the 90%, 75%, 50% and 25% buttons fill in a sliding-scale rate, and a note saying which, unless you've typed your own) or **waive** it. These are the same overrides as on the child's program card.
+   - add **extra fees just for them**. These go on every automatic invoice for that child, in any program.
+   - add an **agency** that pays part of each invoice: a fixed amount (the default, and never more than that child's invoice comes to each cycle) or a percentage. Pick one of your agency ledgers or add a new one. The agency goes on the child's billing account, so siblings on that account share it, and an agency already on the account is left as it is. **Use for every child** copies one child's agency to the rest.
+5. **Billing**: how often it bills, from when, and whether invoices are made automatically. The upcoming invoice dates are shown as you choose.
+
+Kinderly then creates the program and shows each part as it finishes. If one part fails, **Try again** picks up where it stopped without adding anything twice, or you can finish on the program's page.
+
 ## The Programs page
 
 Across the top:

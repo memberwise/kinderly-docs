@@ -15,7 +15,16 @@ The child record is the center of Manage. Everything else — attendance, billin
 
 - **Add Child ▾** offers two ways in: **Add Child** to type the details in, or **Scan Document** to [scan a paper enrollment form](/manage/scan-documents/) and let Ellie fill in the child and their family.
 
-When you type a child in, the first step shows their age as soon as you enter a birth date, and marks the classroom whose ages fit (from each classroom's ratio bands). Picking a classroom is optional. Kinderly says if the child is outside a room's age range or the room is full, and how many children and staff the room will have with this child, against its tightest ratio. If a child with the same name, or the same last name and birth date, is already in Kinderly (archived ones included), a yellow banner shows them with an **Open** link, so a returning child isn't added twice. **Gender** and **ethnicity** are required (*Prefer not to say* is a gender option), here and on the child's Info tab.
+**Add Child** walks you through four steps. Each one is saved as you go, so closing partway keeps what you've entered, and **Back** edits it rather than adding the child twice.
+
+1. **Child**: a photo, name, birth date, classroom, gender, ethnicity and address. Large phone photos are shrunk before they're saved.
+2. **Health**: whether they're up to date on vaccinations. Kinderly ticks the doses their age says they should have had; fix any that are wrong, or skip.
+3. **Family**: link parents, guardians and contacts, new or already in Kinderly, with their relationship and whether they can pick up.
+4. **Programs**: enroll them in the [programs](/manage/programs/) they'll attend, and put them on their family's [billing account](/manage/billing/): they join a sibling's open account if there is one, or Kinderly makes one with the first parent paying. This needs a parent linked in the Family step.
+
+The last screen lists what was done, and warns if they're enrolled but won't be invoiced yet.
+
+The first step shows their age as soon as you enter a birth date, and marks the classroom whose ages fit (from each classroom's ratio bands). Picking a classroom is optional. Kinderly says if the child is outside a room's age range or the room is full, and how many children and staff the room will have with this child, against its tightest ratio. If a child with the same name, or the same last name and birth date, is already in Kinderly (archived ones included), a yellow banner shows them with an **Open** link, so a returning child isn't added twice. **Gender** and **ethnicity** are required (*Prefer not to say* is a gender option), here and on the child's Info tab.
 
 In the Family step, a new adult whose email, phone or name matches someone already in Kinderly gets a **Link this guardian** button, which links that person instead of creating a copy.
 - The **search box** filters by name as you type.

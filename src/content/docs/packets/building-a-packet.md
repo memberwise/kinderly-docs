@@ -25,7 +25,7 @@ The title is what families see at the top of their link. "New Family Enrollment"
 - **The canvas** (middle) — where you arrange and connect the flow.
 - **The inspector** (right) — settings for whatever node you've selected. It says "Select a node on the canvas to inspect it" until you pick one.
 
-At the top: the packet title (editable in place), the **Actions** trigger toggle, a save indicator, and **Share**.
+At the top: the packet name (click it to rename; the new name is saved as soon as you click away), a count of the forms, documents, actions and conditions in the packet, the **Actions** trigger toggle, **Save**, **Share**, and a trash can to delete the packet. **Back to packets** above it returns to your list.
 
 Bottom-left of the canvas are zoom in, zoom out, **fit view**, and a lock toggle.
 
@@ -73,7 +73,11 @@ Set the **Actions** toggle at the top to **Immediate** or **Require Approval**. 
 
 ## 8. Save, then share
 
-Click **Save**. The indicator reads **Saved** when everything is stored.
+Dropping a step on the canvas or connecting two steps saves the packet on its own. Moving steps around and changing the **Actions** toggle wait for you: click **Save**. The button reads **Saved** when everything is stored.
+
+If a save doesn't go through, a red **Not saved** badge appears next to **Save**, along with a message that stays on screen until you close it or a save works. It says why the save failed and what to do. If trying again can help (you were offline or briefly signed out, say), the message has a **Try again** button. Your changes stay on the page, so don't close it or reload until they're saved. Kinderly also asks before you close the tab, reload, or click **Back to packets** with unsaved changes.
+
+If the packet was changed in another tab or by someone else since you opened it, Kinderly won't save over those changes. Reload the page to get the latest version, then make your changes again.
 
 Then click **Share** to create a link for a family. See [Sending a share](/shares/sending/).
 

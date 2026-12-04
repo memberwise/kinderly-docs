@@ -56,6 +56,7 @@ The properties pane is grouped into sections. Exactly which appear depends on th
 - **Placeholder** — faint example text inside the box. Use a real example ("Jane Smith"), not a repeat of the label.
 - **Default value** — pre-fills the field. Handy for an answer that's nearly always the same.
 - **Help text (tooltip)** — a hint shown below the field. This is where to put "as it appears on the birth certificate".
+- **Alignment**: **Left** (the default), **Center** or **Right**. It lines up the label, what the family types, and any picture. On a section, it lines up the title, description and every question inside. A question in a section follows the section unless you give it its own alignment.
 
 **Validation**
 - **Required** — the family can't submit until it's filled.

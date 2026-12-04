@@ -7,11 +7,20 @@ sidebar:
 
 **Manage → Staff** lists your team with role, email, sign-in state and status. **View Schedule** jumps to [Scheduling](/manage/scheduling/).
 
-- **Add Staff ▾** offers **Add Staff** to type their details in, or **Scan Document** to [scan their application or new-hire paperwork](/manage/scan-documents/) and let Ellie fill it in. Either way, they're emailed a sign-in for the [Kinderly Staff app](/mobile/teacher-app/).
+- **Add Staff ▾** offers **Add Staff** to walk through their details, or **Scan Document** to [scan their application or new-hire paperwork](/manage/scan-documents/) and let Ellie fill it in. Either way, they're emailed a sign-in for the [Kinderly Staff app](/mobile/teacher-app/).
 - The **search box** filters by name or email as you type, and **Filters** narrows the list further (below).
 - Tick several people to clock them in or out, upload documents, assign a classroom, or [print a sheet for each](/manage/print-sheets/).
 
 ![The staff list showing role, email and status](../../../assets/screenshots/manage-staff.png)
+
+**Add Staff** has four steps, and nothing is saved until the last one:
+
+1. **Role**: pick the closest of lead teacher, teacher, assistant, floater, director, cook, driver or something else. It fills in their role and job title, and you can change both.
+2. **Details**: a photo, name, email (required, as it's how they sign in), phone and hire date.
+3. **Room & pay**: their home classroom, with each room's children, staff, and how many staff it's short; whether they're full-time, part-time, a floater and so on; and their hourly rate or yearly salary. All optional.
+4. **Sign-in**: every staff member gets the Staff app. The team owner can also give **dashboard access** here.
+
+The last screen shows each part as it finishes. If one fails, **Try again** picks up where it stopped without adding them twice.
 
 ### Filters
 
@@ -71,7 +80,7 @@ Each certification on the **Certifications** tab shows the same statuses as the 
 
 Staff sign in to the [Kinderly Staff app](/mobile/teacher-app/) by default. To let someone sign in to Kinderly on the web as well, give them dashboard access:
 
-- **When adding them** — turn on **Give Dashboard Access** in the Add Staff form. It's off unless you turn it on.
+- **When adding them** — turn on **Dashboard** in the last step of Add Staff. It's off unless you turn it on, or pick the **Director** role, which turns it on for you.
 - **Later** — use **Give Dashboard Access** on their page, next to **Scan Document**. Once they have it, the same button reads **Revoke Dashboard Access**, in red.
 
 Dashboard access comes with administrative privileges, so the staff member becomes an **Administrator**. They join your team and are emailed a link to set their password; they sign in with the same email they use for the staff app. Revoking it removes them from your team on the web and leaves their staff app access alone.

@@ -5,7 +5,12 @@ sidebar:
   order: 5
 ---
 
-**Manage → Classrooms** lists each room with its student and staff counts. **Add Classroom** creates one.
+**Manage → Classrooms** lists each room with its student and staff counts. **New classroom** creates one in four steps, and nothing is saved until the last:
+
+1. **Room**: pick an age group (infants, toddlers, twos, preschool, pre-K, school-age or mixed ages) and name the room.
+2. **Ratios & seats**: tick the [ratio rules](#ratios) that apply. The ones matching the age group are ticked for you. Add the licensed seats and, optionally, monthly tuition for one seat. Kinderly says how many staff a full room needs.
+3. **Staff**: pick who works there. Anyone already in another room moves over.
+4. **Children**: pick who's in it. The list shows children whose age fits first, and anyone moving from another room is kept in their room history.
 
 ![The classrooms list showing student and staff counts per room](../../../assets/screenshots/manage-classrooms.png)
 

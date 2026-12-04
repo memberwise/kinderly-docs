@@ -44,7 +44,14 @@ Bank payments take a few business days to clear. Until then the payment shows as
 
 A **billing account** is who gets the invoice. It can have several **holders** (both parents, say) and cover several children, so a family gets one invoice rather than one per child.
 
-**New account** creates one. Children are attached from their own [record](/manage/children/#billing).
+**New account** walks through four steps, and nothing is saved until the last:
+
+1. **Family**: pick the parents or guardians who pay. The first one picked is the primary contact.
+2. **Children**: their children are listed. Those without an account always join; those on another account move only if you tick them. **Add a child** finds anyone else.
+3. **Agency**: add any agency that pays part of each invoice, as a fixed amount (the usual for a subsidy) or a percentage. An agency never pays more than the invoice; the family pays what's left.
+4. **Review**: name the account (it suggests "*Last name* Family") and check who gets the invoices.
+
+Children can also be attached from their own [record](/manage/children/#billing).
 
 Billing has four tabs along the top: **Accounts**, **Invoices** (every invoice across all accounts), **Review** (automatic invoices [held for you to check](#reviewing-invoices-before-they-go-out), with a count of how many are waiting) and **Charges** (late fees and one-off charges waiting to be invoiced).
 

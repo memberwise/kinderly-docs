@@ -34,6 +34,7 @@ A 30-field wall of inputs feels endless. The same 30 fields under four headings 
 | **Number** | A number, with an optional minimum, maximum, decimal places and unit ("hours"). | Hours per week, number of children |
 | **Currency** | A dollar amount, shown as $0.00. | A deposit or tuition amount the family tells you |
 | **URL** | Web address. | Rarely needed on family forms |
+| **Hidden Text** | Text the family types without seeing it, like a password. | A login you need, or the social media accounts you'll tag. See [Hidden Text](#hidden-text) below |
 
 :::tip[Use the right input type, not just Text]
 Email and Phone aren't only about validation — they change the on-screen keyboard a parent gets on their phone. Using a plain Text field for a phone number makes a parent hunt for digits on a letter keyboard.
@@ -108,6 +109,18 @@ In responses you see the address on one line. In a packet, an Address question c
 
 :::tip[Use Address, not four Text fields]
 Separate street, city, state and ZIP text fields work, but families mistype them, and each one has to be bound on its own. The Address field gets a real address from a suggestion and hands every part to your actions at once.
+:::
+
+## Hidden Text
+
+A **Hidden Text** field shows dots instead of what the family types, the way a password box does, and the family has no way to show it. Below the box it says *Hidden as you type. Only the center can see it.* Type your own help text to replace that line.
+
+In [Form responses](/shares/admin/#form-responses) the answer shows as dots too. Click the eye beside it to show it, and again to hide it. A printed response shows the text in full. The family's own copy of their answers keeps it hidden, on screen and on paper.
+
+Because the family can't check what they typed, ask for one thing per field and keep it short. Hidden Text answers are never filled in ahead of time on a [renewal](/documents/renewals/): the family types them again each year.
+
+:::caution[Hidden isn't the same as secure]
+The answer is hidden on screen, but anyone on your team who can see the share's responses can show it, print it, or download it in the spreadsheet. Ask families for a password only when you need it, and remove it when you're done.
 :::
 
 ## Choosing between Legal and Checkbox

@@ -41,9 +41,9 @@ At the top: type and status, the recipient, when it was created, and view count.
 
 Every form submitted through this share. Each response reads like the form the family filled in: the same order, under the same section headings, with every question shown. A question they skipped says *Not answered*, and the header counts them, like *13 of 14 answered*, so you can see at a glance whether anything is missing. It also shows when it was submitted and by whom.
 
-Answers are laid out to be read, not decoded: contacts, allergies and other lists as small tables, a weekly schedule as days and times, consents as a tick or a cross for each statement, ratings as stars, signatures and uploads as previews. Answers to questions since deleted from the form are kept at the bottom.
+Answers are laid out to be read, not decoded: contacts, allergies and other lists as small tables, a weekly schedule as days and times, consents as a tick or a cross for each statement, ratings as stars, signatures and uploads as previews. [Hidden Text](/forms/field-types/#hidden-text) answers show as dots: click the eye to show one. Answers to questions since deleted from the form are kept at the bottom.
 
-- **Print** on a response prints just that one, as a clean page with the packet, form, date and family at the top.
+- **Print** on a response prints just that one, as a clean page with the packet, form, date and family at the top. Hidden Text answers print in full.
 - **Print all** prints every response, one per page.
 - **Download → Spreadsheet (CSV)** gives one row per response and one column per question, ready for Excel or Google Sheets. **Data file (JSON)** is the same for other software.
 - **Expand all / Collapse all** opens or folds every response. With more than three, they start folded.
