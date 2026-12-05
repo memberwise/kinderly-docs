@@ -7,7 +7,7 @@ sidebar:
 
 The **Teacher app** is the on-the-floor companion for staff.
 
-![The teacher app home screen: clocked in, the Center today card with 4 of 10 children here, the classroom card and today's roster with four children signed in](../../../assets/screenshots/mobile-teacher-home.png)
+![The teacher app home screen: the clock-in card, Center today with each room's ratio and 3 to check, the classroom cards and today's roster](../../../assets/screenshots/mobile-teacher-home.png)
 
 ## Signing in and out
 
@@ -95,11 +95,41 @@ The tag takes a second in the moment and is far more accurate than trying to rem
 
 ## Schedule and time off
 
-![The Schedule screen showing the current week and the Request Time Off button](../../../assets/screenshots/mobile-teacher-schedule.png)
+![The Schedule screen: Friday's shifts for everyone, yours marked You, an out-by-ratio shift, the Edit schedule button and Request Time Off](../../../assets/screenshots/mobile-teacher-schedule.png)
 
 - See your shifts for the current week. A shift whose out time shows as **Ratio** has no set finish: you may be sent home once you're not needed for ratio, and no later than the time shown underneath.
 - Submit a PTO request. Administrators are notified, and you're notified of their answer.
 - Cancel a pending PTO request.
+
+### Editing the schedule
+
+If your role can edit Staff, the Schedule screen has an **Edit schedule** button (the pencil calendar at the top). It edits the same schedule as [Scheduling](/manage/scheduling/) on the web, a day at a time.
+
+![The schedule editor: the week's days with headcounts, Friday's ratio covered all day, and each person's shifts, two of them flagged Double-booked](../../../assets/screenshots/mobile-teacher-schedule-editor.png)
+
+- The days across the top show how many people are on. A red dot means something to check or a room short of ratio.
+- The card at the top says whether ratio is covered that day, and lists each room and time that's short.
+- Tap **+** on a person for a **New shift** (pick several days to add them all at once), **Time off**, or to paste a copied shift.
+- Tap a shift to edit it. Hold it down to **Copy**, **Repeat on other days**, **Move to another day**, **Give to someone else** or **Delete**. Each offers **Undo**.
+- The checklist button at the top, with a count, lists the week's **Things to check** and **Short of ratio**, as on the web.
+- The **⋮** menu copies last week here, copies this week to next week, sends the week to staff, or clears it.
+
+## My documents
+
+**My documents** in the menu shows your own paperwork:
+
+- **To fill out**: forms and documents the center has sent you. Tap one to open and finish it.
+- **Compliance**: your background check, TB test, physical and other checks, with when each expires. Checks your center has marked not needed aren't shown.
+- **Certifications**: your CPR, first aid and other certificates, flagged in orange when one is expiring soon.
+- **My files** and **From the center**: files on your staff record and documents the center gives every staff member, to open on your phone.
+
+![My documents: compliance checks with a TB test expiring soon, and Pediatric First Aid and CPR certifications](../../../assets/screenshots/mobile-teacher-my-documents.png)
+
+## Sending to a family
+
+**Send to a family** in the menu sends a packet, form or document to a family from your phone. The **Documents** tab opens at the top of your center's documents. Tap a folder to go into it, use the path at the top (or Back) to go up, and search within the folder you're in.
+
+![Send to a family, Documents tab: inside the Converted from profiles folder, with the path back to All documents and three PDFs to send](../../../assets/screenshots/mobile-teacher-send-folders.png)
 
 ## Posts
 
@@ -145,7 +175,7 @@ Signing children in and out tells you who *should* be in the room. A name-to-fac
 
 ## Scanning paper forms
 
-Administrators on the **Bloom plan and above** can turn paper forms into Kinderly records from their phone. It works the same way as [Scan a document](/manage/scan-documents/) on the web.
+On the **Bloom plan and above**, staff whose role includes **Forms, documents & packets** can turn paper forms into Kinderly records from their phone. It works the same way as [Scan a document](/manage/scan-documents/) on the web.
 
 **Starting a scan**
 
@@ -171,7 +201,7 @@ Ellie reads on Kinderly's servers, so locking your phone or closing the app does
 
 ## Running the center from your phone
 
-These are for **administrators**. Everything here uses the same records as the web, so whatever you do on your phone shows up on the laptop and the other way round.
+These are for directors and office staff: each one shows when the person's [role](/getting-started/people-and-roles/) includes its area, such as **Payroll** or **Family billing**. Everything here uses the same records as the web, so whatever you do on your phone shows up on the laptop and the other way round.
 
 ### Center today
 
@@ -189,6 +219,18 @@ Late arrivals are only worked out for children with a schedule under Manage → 
 ### Time-off requests
 
 **Time-off requests** in the menu lists what's waiting, with who else is already off on those days. **Approve** or **Deny**, and the person is told. Each request can be answered once; change an answer later under **Manage → Scheduling** on the web.
+
+### Fixing someone's time clock
+
+If your role can edit **Staff**, open a staff member (**Staff** in the menu, then their name) and tap **Time clock**. It lists their clock-ins and clock-outs a day at a time, newest first, with the hours worked that day. A day that has a clock-in but no clock-out is marked **No clock-out**, and today shows **Still in** while they're on the clock.
+
+![Emily's time clock: Today still in, Thursday 5h 30m with a note about leaving early, Wednesday marked No clock-out, and Tuesday 8h 34m](../../../assets/screenshots/mobile-teacher-time-clock.png)
+
+- Tap a record to change its time, its type or its note.
+- **+** on a day (or **Add record**) adds a clock-in, clock-out or absence, such as the clock-out someone forgot.
+- The bin deletes a record, with **Undo** for a few seconds.
+
+It's the same record as their [attendance and hours](/manage/staff/#attendance-and-hours) on the web, so payroll and hours reports pick up the change. Only clock-ins and clock-outs are here: children they signed in stay on the children's attendance.
 
 ### Approving a returned packet
 
@@ -247,7 +289,7 @@ Removing an allergy, immunization, ratio or field takes it off the list for new 
 
 ## Messaging
 
-Two-way chat with families, in words or photos, with push notifications.
+Two-way chat with families, in words or photos, with push notifications. If your center has turned in-app messaging off for you, Messages isn't in your tabs or menu.
 
 - Teachers see their own classroom's conversations, and those that don't belong to a classroom. Only the staff who can see a conversation are notified of it.
 - Admins, and staff with no assigned classroom, see every conversation.

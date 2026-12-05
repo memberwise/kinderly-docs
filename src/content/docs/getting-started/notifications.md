@@ -2,7 +2,7 @@
 title: Notifications
 description: The bell in the left sidebar — what it tells you about, how to clear it, and how to choose what shows up.
 sidebar:
-  order: 6
+  order: 7
 ---
 
 The **bell** at the bottom of the left sidebar, just above Settings, is where Kinderly tells you about things that need your attention: a family's payment, a classroom out of ratio, a food program claim that hasn't been filed. It's on every page, and you don't need to set anything up.

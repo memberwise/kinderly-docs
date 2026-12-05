@@ -9,10 +9,10 @@ sidebar:
 
 Nothing is saved until you've reviewed it and pressed **Apply**.
 
-:::note[Bloom and above, administrators only]
+:::note[Bloom and above, roles with Forms]
 Scanning is part of the **Bloom plan and above**. On the free plan, **Scan Document** explains the upgrade instead; a scan already read can still be reviewed and applied after a downgrade.
 
-It's available to Manage users on the web and to staff with the **Administrator** role in the [Kinderly Staff app](/mobile/teacher-app/). It's part of Ellie, so it uses your Ellie allowance like everything else Ellie does.
+It's available to anyone whose [role](/getting-started/people-and-roles/) includes **Forms, documents & packets**, on the web and in the [Kinderly Staff app](/mobile/teacher-app/). It's part of Ellie, so it uses your Ellie allowance like everything else Ellie does.
 :::
 
 ## Starting a scan

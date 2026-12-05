@@ -7,14 +7,23 @@ sidebar:
 
 The **Parent app** is the companion app for families.
 
-![The parent app home screen, showing each child's sign-in status and the Quick Access tiles](../../../assets/screenshots/mobile-parent-home.png)
+![The parent app home screen, with each child's status, a past-due bill and a form waiting under Needs your attention](../../../assets/screenshots/mobile-parent-home.png)
 
-## Your children
+The tabs along the bottom are **Home**, **Messages**, **Calendar**, **Billing** and **Documents**. A number on **Documents** counts the forms waiting on you.
 
-- See every child linked to you with their current **signed-in / signed-out** status and classroom.
-- Open a child's profile for full details.
+## Home
+
+**Home** opens with a greeting and today's date, then:
+
+- **Your children**: each child linked to you, with their classroom and whether they're **signed in**, **signed out**, or reported **out** for the day. Tap a child to see their daily notes.
+- **Needs your attention**: any balance to pay and when it's due, marked if it's past due, with **Review & pay**, and any forms the center is waiting on, with **Open documents**. When nothing needs you, this section isn't shown.
+- **Shortcuts**: **Sign in / out**, **Absences & pickup**, **Daily notes**, **Photos**, **Learning**, **Health & safety**, **Announcements**, and **Menu**. Learning appears when your center uses curriculum tracking, and Menu when it publishes a menu.
+- **Announcements & news**: the latest few posts, with **See all**.
+- **Your center**: see [Center info](#center-info).
 
 ## Absences and pickup
+
+![The Absences & pickup screen, with Out, Running late and Someone else is picking up, and each child's pickup list](../../../assets/screenshots/mobile-parent-absences.png)
 
 **Absences & pickup** on the home screen tells the center ahead of time:
 
@@ -35,7 +44,14 @@ Emergency contacts and case workers linked to a child can't send these or see th
 ![The Daily Notes screen, filtered by child and entry type](../../../assets/screenshots/mobile-parent-daily-notes.png)
 
 - Scroll a feed of everything that happened: diaper changes, naps, food, photos, milestones, notes. Keep scrolling for older notes, or tap the calendar to choose a day.
+- Pick one child or **All children**, and one kind of entry or **All types**. Tapping a child on the home screen opens this already filtered to them.
 - React to entries with 👍 ❤️ 😊. Teachers see who reacted.
+
+## Learning
+
+![The Learning screen's Story tab, showing a milestone a teacher noticed](../../../assets/screenshots/mobile-parent-learning.png)
+
+If your center tracks learning, the **Learning** shortcut shows each child's progress, with a tab each for **Story**, **Progress** and **Reports**. **Story** lists the milestones teachers have noticed, newest first, with the skill area, who noticed it, and how far along your child is, such as **Emerging**. Choose the child at the top.
 
 ## Photos
 
@@ -45,11 +61,19 @@ To save several at once, tap **Select** (or hold a photo), choose the ones you w
 
 ## Posts
 
-![The Feed screen with News, Announcement and Event filters](../../../assets/screenshots/mobile-parent-feed.png)
+The newest posts show on the home screen under **Announcements & news**. **See all**, or the **Announcements** shortcut, opens the full feed, which you can narrow to **News**, **Announcement**, **Event** and the other kinds of post.
 
 Read center announcements — closures, events, news — posted by admins. You get a notification for new announcements and closings, unless your center chose otherwise. Posts can carry **photos and video**; video plays inline in the feed, with a still frame showing while it loads. Pinned posts appear first.
 
 Recurring events show as a single entry with their cadence — *"Occurs every Tue & Fri"* — rather than filling the feed with one row per date.
+
+## Calendar
+
+The **Calendar** tab lists what's coming up: your center's **events** and **closures**, soonest first, each with its time, place and how often it repeats. Tap the calendar button to pick a day on a month grid and see just that day.
+
+![The Calendar tab's Menu, showing breakfast and snacks for each day of the week](../../../assets/screenshots/mobile-parent-menu.png)
+
+If your center publishes its meal menu, Calendar has a second tab, **Menu**, with each day's meals for the week. Use the arrows to move a week at a time, and **Today** to come back. The **Menu** shortcut on the home screen opens it directly.
 
 ## Center info
 
@@ -57,7 +81,9 @@ Your center's name, address, contact details, operating hours, days open, closed
 
 ## Paperwork
 
-Forms, documents and packets your center sends through [Shares](/shares/overview/) appear at the top of **Documents**, under **To fill out**. That covers anything filed on you, and anything filed on a child you're a parent or family member of. The **Documents** tile on the home screen shows how many are waiting, and you get a push notification when a new one arrives.
+Forms, documents and packets your center sends through [Shares](/shares/overview/) appear at the top of **Documents**, under **To fill out**. That covers anything filed on you, and anything filed on a child you're a parent or family member of. The **Documents** tab shows how many are waiting, the home screen lists them under **Needs your attention**, and you get a push notification when a new one arrives.
+
+![The Documents tab, with a packet to fill out and the family's files below](../../../assets/screenshots/mobile-parent-documents.png)
 
 Tap **Start** to fill it out and sign it inside the app. You're already signed in, so there's no PIN to type. You can stop partway and pick up where you left off later.
 
@@ -73,7 +99,9 @@ Paperwork filed on a child is shown to the child's family, not to case workers o
 
 ## Billing
 
-![The Billing screen showing balance due, payment methods, tax documents and invoices](../../../assets/screenshots/mobile-parent-billing.png)
+![The Billing tab, with the balance due marked overdue and the list of invoices](../../../assets/screenshots/mobile-parent-billing.png)
+
+The **Billing** tab opens with your balance due, and says when it's overdue and whether auto-pay is on. Below the invoices are **Payment methods** and **Tax documents**.
 
 - See every invoice, including line items and balance due. The list shows five at a time. Use the arrows to see more, or choose 10 or 25 per page.
 - Tap **Filter** to narrow the list by status, due date or amount, search by invoice number or item, or change the order.
@@ -124,7 +152,7 @@ The **Health & safety** tile shows:
 
 ## Light or dark
 
-The palette button at the top of the home screen opens **Appearance**: **Match phone** (the default) follows the phone's own light or dark setting, or choose **Light** or **Dark** to keep it that way. It changes straight away and stays set after you sign out.
+Tap your picture at the top of the home screen, then **Appearance**: **Match phone** (the default) follows the phone's own light or dark setting, or choose **Light** or **Dark** to keep it that way. It changes straight away and stays set after you sign out.
 
 ## Messaging
 
@@ -132,15 +160,19 @@ Two-way chat with your center's staff, in words or photos. You'll get a **push n
 
 If your center allows it, **Message teachers** starts a conversation with the teachers in your child's classroom. With children in more than one room, you choose which. Those teachers and the center's administrators can see it. Without that button, your center writes first and you reply.
 
+If there's no **Messages** tab at all, your center has turned in-app messaging off for you. Contact the center another way.
+
 ## Notifications
 
-Tap your picture on the home screen, then **Notifications**, to choose which kinds you want: messages, daily notes, sign-in and sign-out, announcements and closings, learning, billing, and forms. **Incident reports and medication always notify you.** Turning one off only stops the notification; everything still shows in the app.
+![The Notifications screen, with a switch for each kind of notification](../../../assets/screenshots/mobile-parent-notifications.png)
 
-If your center has turned it on, you're told when your child is **signed in or out** and by whom. You aren't told about the ones you do yourself.
+Tap your picture on the home screen, then **Notifications**, to choose which kinds you want: messages, daily notes, announcements and closings, learning (if your center tracks it), billing, and forms and documents. **Incident reports and medication always notify you.** Turning one off only stops the notification; everything still shows in the app.
+
+If your center has turned it on, you're told when your child is **signed in or out** and by whom, and the list has a switch for that too. You aren't told about the ones you do yourself.
 
 ## Files
 
-![The Documents screen listing files and generated payment statements](../../../assets/screenshots/mobile-parent-documents.png)
+Below **To fill out** on the **Documents** tab are **My Documents** and a list for each child.
 
 - See files linked to you or your children.
 - See documents your center gives every family automatically, such as the handbook or a feeding plan. These are marked **From your center** and can be opened but not removed — see [Auto-apply documents](/documents/auto-apply/).

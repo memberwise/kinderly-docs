@@ -73,7 +73,7 @@ Add each staff member under **Manage → Staff → Add Staff ▾**, either by ty
 Staff you bring in with **Import Data** get a record but no invitation. Open each one, go to the **App Access** tab and choose **Grant App Access**. **Manage → Staff → Filters → Staff app → No account** lists who still needs it.
 :::
 
-Staff get the Teachers app only. To let someone such as an office manager use Kinderly on the web as well, turn on **Give Dashboard Access** when you add them, or later from their page. That makes them an **Administrator**, so give it only to people who need it. See [Staff → Dashboard access](/manage/staff/#dashboard-access).
+Staff start as **Teacher**: the Teachers app only, for their own classroom. To let someone such as an office manager use Kinderly on the web as well, give them a role with the web dashboard, such as **Back office** or **Front desk**, from **Change role** on their page or in **Settings → People & roles**. See [People & roles](/getting-started/people-and-roles/).
 
 ### What staff see
 
@@ -117,7 +117,7 @@ Families who join later need the app too. Grant **App Access** when you add them
 
 ### What families see
 
-![The Parents app home screen, with each child's sign-in status and the quick access tiles](../../../assets/screenshots/mobile-parent-home.png)
+![The Parents app home screen, with each child's sign-in status, what needs the family's attention, and the shortcuts](../../../assets/screenshots/mobile-parent-home.png)
 
 On the [Parents app](/mobile/parent-app/), families:
 

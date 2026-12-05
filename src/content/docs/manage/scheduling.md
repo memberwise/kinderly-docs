@@ -17,7 +17,42 @@ A week grid, staff down the side and days across the top. Each staff member show
 - Click cells to select several days, then create shifts for all of them at once.
 - Each cell offers **Shift** or **Time Off**.
 - **Today** returns to the current week; the arrows move between weeks.
+- **Find a staff member** and the classroom filter narrow the grid. The classroom filter keeps anyone whose own room it is, or who has a shift there that week.
+- **Drag** a shift to another day or another person to move it. Hold **Ctrl**, **⌘** or **Alt** while you drop to copy it instead.
+- The copy icon on a shift puts it on a clipboard. Then **Paste** from any cell's hover, or select several cells and paste into all of them at once. **Esc** clears the selection and the clipboard.
+- Moves, deletes, copies and clears all offer **Undo** for a few seconds afterward.
+- The **Day totals** row along the bottom shows how many people are on each day, their hours, and whether ratio is covered.
+
+### The Week menu
+
+**Week** at the top of the grid has the jobs that touch a whole week:
+
+- **Copy last week's shifts here** copies last week day for day. Choose **Add** to keep what's already scheduled, or **Replace** to clear this week's shifts for the people being copied first. Anyone with approved full-day time off that day is skipped, and a shift that's already there isn't doubled.
+- **Copy this week to next week** works the same way, forward.
 - **Print** produces a copy for the staff room wall.
+- **Clear this week's shifts** removes every shift for the people shown (time off stays). Undo puts them back.
+
+**Send to staff** sends everyone with a shift that week a notification with their shift count and hours. Use it once the week is settled.
+
+### Things to check
+
+The grid checks the week as you build it. **N to check** at the top opens the list, and the shift involved gets a colored ring and a short label:
+
+- **Double-booked**: two shifts for the same person overlap.
+- **On time off**: a shift falls on approved time off. **Time off asked** is the same against a request that's still pending.
+- **Over max hours**: the week goes past the **max hours / week** on their Employment tab.
+- **Long shift**: over 12 hours.
+- **Short rest**: less than 8 hours between one shift ending and the next starting, including across the end of the week.
+
+### Short of ratio
+
+**Short of ratio** lists the half hours where a room would have fewer staff than its ratios need. It's worked out from the children's weekly schedules (the **Children** tab) and each room's ratios, against the shifts scheduled there. A shift counts toward the room set on the shift, or the staff member's own room when it has none. Staff who don't count toward ratio are left out.
+
+It only knows what the children's schedules say. A room whose children have no weekly schedule has nothing to check.
+
+:::tip[Fix the red before you send]
+Clear **Short of ratio** and the red items in **Things to check**, then **Send to staff**. A schedule that already covers ratio means fewer last-minute phone calls on the day.
+:::
 
 :::tip[Select the whole week, then create once]
 For someone on a fixed pattern, click all five cells and create the shift in one go rather than five times. Multi-select is the difference between scheduling a team in minutes and in half an hour.
@@ -49,6 +84,8 @@ Marking time off rather than leaving a cell blank is what stops a planned absenc
 :::
 
 ### Time-off requests
+
+You can also build the schedule from your phone: see [Editing the schedule](/mobile/teacher-app/#editing-the-schedule) in the Staff app.
 
 Staff ask for time off in the [Staff app](/mobile/teacher-app/#schedule-and-time-off). Administrators get a notification, and the request shows on the grid as **Pending**. Open it and set it to **Approved** or **Denied**, or answer from **Time-off requests** in the Staff app, which also shows who else is off on those days. The person is told either way.
 

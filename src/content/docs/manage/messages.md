@@ -56,6 +56,16 @@ The **Center messages** tab broadcasts to multiple guardians at once. Use it for
 Replies to a broadcast come back as individual threads. Send one to sixty families asking them to confirm something and you've made sixty conversations for yourself. For anything needing a response from every family, send a [form](/forms/overview/) instead — the answers arrive collated.
 :::
 
+## Turning messaging off for one person
+
+A parent or staff member can have in-app messaging turned off: the **In-app messaging** switch on the **App Access** tab of their page under Guardians & Contacts or Staff.
+
+- Messages disappears from their app, and they get no message notifications.
+- You can't start or reply to a conversation with a parent who has it off. Center messages sent **in app** go to them by email instead when they have an email address, and are skipped otherwise.
+- A staff member with it off isn't one of the teachers parents can write to.
+
+Nothing is deleted. Turn it back on and the conversations are where they were.
+
 ## Choosing the right channel
 
 | You want to… | Use |
