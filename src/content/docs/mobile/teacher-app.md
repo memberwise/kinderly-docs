@@ -49,7 +49,7 @@ It's the same daily notes families see, so there's nothing to record twice. A na
 
 ## From families
 
-**From families** in the menu lists what parents sent from their app: children who will be out, running late, and other people picking up, today and coming up. Tap the check mark to show the family you've seen it, or the phone to call the person picking up. The child's teachers and the administrators are notified when one arrives or is canceled.
+**From families** in the menu lists what parents sent from their app: children who will be out, running late, and other people picking up, today and coming up. Tap the check mark to show the family you've seen it, or the phone to call the person picking up. The child's teachers and the directors are notified when one arrives or is canceled, as long as the child is in a classroom they can see.
 
 :::caution[A notice isn't attendance, or permission]
 Mark an absent child absent as you always have. Check photo ID before letting a child go with someone who isn't on their pickup list.
@@ -98,7 +98,7 @@ The tag takes a second in the moment and is far more accurate than trying to rem
 ![The Schedule screen: Friday's shifts for everyone, yours marked You, an out-by-ratio shift, the Edit schedule button and Request Time Off](../../../assets/screenshots/mobile-teacher-schedule.png)
 
 - See your shifts for the current week. A shift whose out time shows as **Ratio** has no set finish: you may be sent home once you're not needed for ratio, and no later than the time shown underneath.
-- Submit a PTO request. Administrators are notified, and you're notified of their answer.
+- Submit a PTO request. Directors whose role can edit staff are notified, and you're notified of their answer.
 - Cancel a pending PTO request.
 
 ### Editing the schedule
@@ -153,7 +153,7 @@ Directors also get **Waitlist** (open seats, who's next, offer and enroll), **Re
 
 ## Finding everything else
 
-The **⋮** menu in the top right is the app's hub — everything that isn't the roster lives here.
+The **⋮** menu in the top right is the app's hub — everything that isn't the roster lives here. It only shows what your [role](/getting-started/people-and-roles/) lets you open, so two people at the same center can see different menus. If you follow a link to something your role doesn't include, such as a notification shared by a co-worker, the app says **You don't have permission to view this** and offers a way back. Ask an owner or administrator if you need it.
 
 ![The teacher app menu](../../../assets/screenshots/mobile-teacher-menu.png)
 

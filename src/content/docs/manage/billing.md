@@ -104,6 +104,16 @@ You add, rename and remove agency ledgers under **Settings → Billing → Agenc
 
 The **Invoices** tab lists every invoice raised. Charges come from the [program](/manage/programs/) a child is enrolled in, with any **Program Fee Overrides** on the child's record applied automatically.
 
+### Failed payments
+
+When a payment doesn't go through, Kinderly keeps the attempt on the invoice and tells you. That covers a card declined in the parent app, a parent who doesn't finish their bank's security check, an autopay charge that's declined, a card you charge at the front desk, and a bank payment that bounces a few days later.
+
+- **On the invoice.** Open the invoice and the failed attempt is listed under **Payments**, crossed out. It shows the reason ("Insufficient funds", "Card expired"), who tried it, how (**Parent app**, **Autopay** or **Front desk**), the card or bank account, and when. The small code under it is Stripe's, if you ever need to ask support.
+- **On the list.** An unpaid invoice whose latest attempt failed shows a red **Payment failed** badge, or **N failed attempts** if there were several, on both the family's account and **Invoices**. To see only those, choose **Payment failed** under **Filters → Status** on **Invoices**. The badge goes away once the family pays.
+- **In the bell.** You get a **Payment failed** notification, also pushed to administrators' phones. A parent trying several cards in a row gives you one notification, updated with the latest attempt, and one push. A decline at the front desk isn't pushed, because whoever ran the card already saw it.
+
+Failed attempts never count toward what the family has paid. The family is told too. When an autopay charge or a card you run at the front desk is declined, or a bank payment bounces, the parent whose card or account it was gets a push notification. Everyone who receives the account's billing emails gets an email with the reason and a link to pay another way. A parent declined in the app sees the reason on screen, so they aren't sent anything else. Families never see the list of attempts.
+
 ### Reviewing invoices before they go out
 
 Automatic invoices normally go out on the program's billing day. You can have them wait for you instead, so you can check and change them before any family sees one. A common reason is a holiday week: you're open two days for Thanksgiving, and your policy is not to charge for the days you're closed.

@@ -38,16 +38,18 @@ Notifications stay in the bell for 60 days.
 
 ## What you'll be notified about
 
+You're only told about what your role lets you open. Someone whose role has no **Payroll**, for example, never sees payroll notifications in the bell or on their phone. Roles are set in **Settings → People & roles**.
+
 | Notification | When |
 |---|---|
 | **Payments received** | A family pays an invoice in the parent app, or a bank payment clears. Autopay is grouped into one running total per day rather than one notification per family. |
-| **Failed payments & refunds** | A card is declined, a bank debit bounces, an autopay charge fails, or a refund you issued doesn't go through. The invoice is open again, so you'll want to follow up. |
-| **Invoices to review** | Automatic invoices were held for you to check and send, or a review period ended with some still waiting. One notification for the whole queue, also pushed and emailed to administrators; it clears when nothing is waiting. See [Billing](/manage/billing/#reviewing-invoices-before-they-go-out). |
+| **Failed payments & refunds** | A card is declined (in the parent app, by autopay or at the front desk), a bank debit bounces, or a refund you issued doesn't go through. It says who tried, with which card or account, and why; repeated declines on one invoice update one notification. See [Failed payments](/manage/billing/#failed-payments). |
+| **Invoices to review** | Automatic invoices were held for you to check and send, or a review period ended with some still waiting. One notification for the whole queue, also pushed and emailed to directors whose role covers family billing; it clears when nothing is waiting. See [Billing](/manage/billing/#reviewing-invoices-before-they-go-out). |
 | **Out-of-ratio classrooms** | A room has too few staff clocked in for the children who are signed in. Updates as the headcount changes and resolves itself when the room is back in ratio. |
 | **Upcoming classroom moves** | A planned move, or a child aging into the next room, comes within your classroom-move lead time. Each move appears once, and resolves after its date passes or it's completed or canceled. |
 | **Food program (CACFP)** | A meal count hasn't been started, a finalized count has errors, last month's claim hasn't been filed, or eligibility forms are expiring. See [Food Program](/manage/food-program/). |
 | **Expiring documents & renewals** | A document, person file, shared link or staff certificate is close to its expiration date, a family is overdue on a yearly update, or an update is waiting for your review. See [Renewals](/documents/renewals/). |
-| **Drills, medication & incidents** | An emergency drill is due within a week or overdue, a scheduled medication dose is due now for a child who is signed in (also pushed and emailed to administrators), a scheduled dose wasn't recorded yesterday for a child who was here, or a serious incident was reported. See [Safety](/manage/safety/). |
+| **Drills, medication & incidents** | An emergency drill is due within a week or overdue, a scheduled medication dose is due now for a child who is signed in (also pushed and emailed to directors whose role runs Safety), a scheduled dose wasn't recorded yesterday for a child who was here, or a serious incident was reported. See [Safety](/manage/safety/). |
 | **Integration problems** | A scheduled KinderConnect submission failed, or attendance hasn't reached the state for longer than your schedule allows. |
 | **Payroll ready to approve** | A pay period has ended and its hours are waiting for you, or the period after your last approved one has ended and nobody has opened it yet. Clears once you approve. See [Payroll](/manage/payroll/). |
 | **Time-off requests** | A staff member asks for time off in the staff app. Clears once it's answered. |
@@ -71,7 +73,7 @@ Two settings that affect the whole center live elsewhere, under **Manage → Set
 
 ## On your phone
 
-Administrators signed in to the **Kinderly Staff** app also get a push notification for the things you're most likely to act on straight away. Tapping one opens the right screen in the app:
+Directors signed in to the **Kinderly Staff** app also get a push notification for the things you're most likely to act on straight away, as long as their role covers it (a director without **Payroll** gets no payroll pushes). Tapping one opens the right screen in the app:
 
 | Push | Opens |
 |---|---|
@@ -89,7 +91,7 @@ Administrators signed in to the **Kinderly Staff** app also get a push notificat
 | **Offer accepted** / **Offer declined** | Waitlist |
 | **Asked for time off** | Time-off requests, to approve or deny |
 | **Your time off was approved** / **wasn't approved** | Schedule (only the person who asked, administrator or not) |
-| A child's name, with **Out**, **Late** or **Pickup** | From families (also the teachers in the child's room) |
+| A child's name, with **Out**, **Late** or **Pickup** | From families (also the teachers in the child's room, and only people who can see that child's classroom) |
 | **Ready to review** / **Ellie couldn't read your…** | The scan (only the person who started it) |
 
 These pushes **follow the categories you've turned off here**: turn off **New leads** and you won't get inquiry pushes either. Pushes also appear in the app's own notification list, so one you swiped away is still there. Out-of-ratio alerts are pushed separately, as set under **App settings**.

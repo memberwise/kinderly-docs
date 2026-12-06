@@ -87,7 +87,7 @@ Marking time off rather than leaving a cell blank is what stops a planned absenc
 
 You can also build the schedule from your phone: see [Editing the schedule](/mobile/teacher-app/#editing-the-schedule) in the Staff app.
 
-Staff ask for time off in the [Staff app](/mobile/teacher-app/#schedule-and-time-off). Administrators get a notification, and the request shows on the grid as **Pending**. Open it and set it to **Approved** or **Denied**, or answer from **Time-off requests** in the Staff app, which also shows who else is off on those days. The person is told either way.
+Staff ask for time off in the [Staff app](/mobile/teacher-app/#schedule-and-time-off). Directors whose role can edit staff get a notification, and the request shows on the grid as **Pending**. Open it and set it to **Approved** or **Denied**, or answer from **Time-off requests** in the Staff app, which also shows who else is off on those days. The person is told either way.
 
 ## Children's schedules
 

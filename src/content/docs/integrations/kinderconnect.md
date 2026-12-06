@@ -185,7 +185,7 @@ skipped rather than failed — nothing errors, and the last run still shows as a
 success.
 
 Kinderly checks for this once a day. If nothing has reached the state for
-noticeably longer than your cadence allows, your administrators get the same
+noticeably longer than your cadence allows, directors whose role covers Integrations get the same
 kind of alert, saying how far behind you are and — where we can tell — why.
 
 The allowance follows your **cadence**, not a fixed number of days: a weekly

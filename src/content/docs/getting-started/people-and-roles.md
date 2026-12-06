@@ -80,4 +80,6 @@ If you move to a plan below Grove, people keep the custom roles they have and yo
 
 People who signed in to the web before roles existed keep full access until you give them a role. In People & roles they show **Web login from before roles**. Choose **Change role** to give them one. This also creates their staff record. **Remove** ends their sign-in to this center.
 
+Staff who were added before roles got a role based on their job title, and they keep the classrooms they had. Teachers can still open every classroom in the staff app. Parent messages still go only to their own classroom, as before. In People & roles they show **Every classroom until you confirm their role**. To limit them to their classrooms, choose **Change role**, check their role and classrooms, and save, even if you keep the same role.
+
 Kinderly's setup team shows as **Kinderly setup** while we help you get started. It has Administrator access and isn't a staff member.
