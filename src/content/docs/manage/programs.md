@@ -35,6 +35,15 @@ Across the top:
 
 Each card shows the amount per cycle ("$4,250.00 / month"), the next bill date, a bar of how many enrolled children will be invoiced, who joined or left in the last 30 days, and the children themselves. Search finds a program or a child in one. **Needs attention** shows programs with children who won't be invoiced, enrolled children but no fees, or invoices that aren't automatic. **Archived** shows retired programs, which you can restore from the card's menu.
 
+## Enrolling children
+
+**Enroll children**, on a program's card menu or its **Children** tab, walks you through two steps:
+
+1. **Children**: search and tick the children joining. Children already in the program are listed but can't be picked twice. **New child** adds one on the spot, with a parent to bill. If any of them has no billing account, you can set one up for them here: each joins their family's account, or gets a new one with their parent responsible.
+2. **Dates**: the first day, and the last day if you know it, or **Ongoing**. Shortcuts pick today, next Monday or the 1st of next month, and for the last day the end of the month, three months on or the end of the year. **Different for each child** gives every child their own row, starting from the shared dates, so you only change the exceptions.
+
+Nothing is saved until you press **Enroll**. A child who was in the program before picks up where their old enrollment left off, and their earlier stint stays in the history. You can change anyone's dates later on the **Children** tab.
+
 ## Who was in a program, and when
 
 Kinderly keeps a history of every enrollment change: a child enrolled or unenrolled, moved from one program to another (on the child's page or by a [transition](/manage/scheduling/#transitions)), their start or end date edited, or everyone unenrolled when a program was archived. Changes made in the teacher app and by a packet's "enroll in program" action are recorded too.

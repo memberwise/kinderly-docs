@@ -183,6 +183,8 @@ Each parent can also turn kinds of notifications off for themselves. Incident re
 
 In the **Teacher App** section, **Teachers can set the time of a note** lets staff choose when a [daily note](/mobile/teacher-app/) happened, up to 7 days back. Off to begin with.
 
+**Shift change alerts** notifies a staff member in the Staff app when one of their upcoming shifts is moved, retimed, put in another room, or removed. It only covers weeks you've already sent with [Send to staff](/manage/scheduling/), so a week you're still building stays quiet. On to begin with.
+
 ## Integrations
 
 Connections to other systems, each with a status showing whether it's working:

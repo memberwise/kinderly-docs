@@ -91,6 +91,7 @@ Directors signed in to the **Kinderly Staff** app also get a push notification f
 | **Offer accepted** / **Offer declined** | Waitlist |
 | **Asked for time off** | Time-off requests, to approve or deny |
 | **Your time off was approved** / **wasn't approved** | Schedule (only the person who asked, administrator or not) |
+| **Your shift changed** / **A shift was removed** / **Your schedule changed** | Schedule (only the person whose shift it was, in a week already sent to staff; turned off with **Shift change alerts** under App settings) |
 | A child's name, with **Out**, **Late** or **Pickup** | From families (also the teachers in the child's room, and only people who can see that child's classroom) |
 | **Ready to review** / **Ellie couldn't read your…** | The scan (only the person who started it) |
 

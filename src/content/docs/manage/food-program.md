@@ -19,20 +19,48 @@ an extra rule.
 
 The Food Program is **off until you turn it on**, because a provider who isn't
 on CACFP shouldn't have to look at half-filled food screens. Until then, the
-page shows only the Setup form.
+page shows what the program does, what to have handy, and a **Set up the Food
+Program** button.
+
+Setup takes about three minutes, in five steps. Each answer is read back to
+you in plain words as you choose it, and nothing is saved or turned on until
+the last step:
+
+1. **Your program**: child care center, or family child care home. Homes also
+   pick a tier, which decides the rate every meal is paid at.
+2. **Agreement**: whether you claim independently or through a sponsor, plus
+   your agreement number, site number, state agency and licensed capacity. Skip
+   any you don't have yet.
+3. **Meals**: the meals you're approved to claim, and your own meal periods
+   mapped onto the USDA meal types. Each meal period says whether it counts
+   toward your claim.
+4. **Children**: the age groups you plan menus for, and whether you care for
+   infants.
+5. **Day to day**: count reminders, when counts lock, and what families see.
+
+The program turns on only after everything has saved. If a save fails, it
+stays off and your answers are kept, so you can try again. When it finishes,
+go straight to planning your first week or to Home.
+
+If you turn the program off later and come back, your earlier answers are
+filled in again.
+
+Everything you set up stays editable under **Setup → Program settings**.
 
 ![The Setup tab, with provider type, approved meals and meal periods](../../../assets/screenshots/manage-food-program-setup.png)
 
 Setup is where you record what your agreement actually says:
 
-- **Provider type** — child care center, or family child care home. Homes also
+- **Provider type**: child care center, or family child care home. Homes also
   pick a tier, which decides the rate every meal is paid at.
-- **Sponsor**, **agreement number**, **state agency** and **licensed capacity**.
+- **Sponsor**, **agreement number**, **site number**, **state agency** and
+  **licensed capacity**.
 - **Meals you're approved to claim.** This is what your agreement covers, which
   isn't always what you serve. A meal you serve but aren't approved for is still
-  recorded — it just stays out of the claim.
+  recorded, but it stays out of the claim.
 - **Your meal periods**, mapped onto the USDA meal types. Your "Second Snack" is
-  USDA's Evening Snack, and the meal pattern is keyed to the USDA name.
+  USDA's Evening Snack, and the meal pattern is keyed to the USDA name. Each
+  period shows whether its meals count toward your claim.
 - **Reimbursement rates**, which turn the claim's estimate into a real number.
 
 :::note[Licensed capacity is worth filling in]

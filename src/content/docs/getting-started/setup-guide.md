@@ -91,7 +91,7 @@ On the [Teachers app](/mobile/teacher-app/), staff:
 Administrators also see the whole center from their phone: today's headcount and ratios, time-off requests to answer, packets waiting for approval, and new inquiries.
 
 :::tip[A shared device at the front door]
-If you'd rather staff and families sign in on one tablet by the door, put the Teachers app on it and use **Kiosk Mode**, protected by the **Kiosk Mode PIN** under **Manage → Settings → App Settings**. To stop staff clocking in from their own phones, turn off **Staff clock in / out from the app** in the same place.
+If you'd rather staff and families sign in on one tablet by the door, put the Teachers app on it and use **Kiosk Mode**, protected by the **Kiosk Mode PIN** under **Manage → Settings → App Settings**. Whether staff can clock in from their own phones is **Allow all staff to clock in / out from their phone** in the same place. New centers start with it off. To allow or block one person, open their staff record and use **Clock in from phone** on the **App Access** tab.
 :::
 
 ## 6. Get families the Parents app

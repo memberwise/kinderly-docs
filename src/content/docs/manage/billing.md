@@ -175,7 +175,7 @@ What you can change depends on whether the invoice has been paid:
 - **Not yet paid, or partly paid.** Changes adjust what the family owes. The invoice can't come to less than the family has already paid, because that would mean giving money back. To do that, use [Refund](#refunds). If your change makes the total match what they've paid, the invoice is marked paid. For example, if a family paid $450 on a $500 invoice because their sibling discount was missing, add a $50 discount and the invoice is settled.
 - **Paid, or with money refunded on it.** The charges are locked, because they've already been paid. Anything you add is a **note for your records**: it shows on the invoice in Kinderly under **For your records** and in the [Invoice Corrections report](/manage/reports/), but it's never added to any total, and families don't see it. Use it to record, say, that a paid invoice included a $50 sibling discount.
 
-Every edit needs a reason. The invoice keeps an **Edit history** of who changed it, when, why, and what it did to the total.
+Every edit needs a reason. The invoice's **History** shows who changed it, when, why, and what it did to the total, alongside everything else that happened to it (see [Billing history](#billing-history)).
 
 To keep the books right, Kinderly won't let an edit:
 
@@ -292,6 +292,22 @@ With **Review late fees before they're billed** on (the default), new fees wait 
 **Add charge** on the same page adds any one-off charge, such as a field trip, to a family's next invoice.
 
 If you use QuickBooks or Xero, late fees go to the income account you map to **Late fees**, or to tuition until you map one.
+
+## Billing history
+
+Every change to a family's billing is written down: who made it, from where, and when. That covers invoices created, edited, voided or deleted, and due dates moved. It covers payments taken, started, cleared, declined or cancelled, account credit received, applied or voided, and refunds. It also covers cards and bank accounts added, removed or made the default, autopay turned on or off, and payers and children added to or removed from the account.
+
+There are three places to read it:
+
+- **On an invoice.** Open the invoice and expand **History**. It reads top to bottom, oldest first: the invoice's whole story from the day it was created.
+- **On an account.** The **History** section under the family's invoices lists everything on the account, newest first. Click an invoice's name in any entry to follow just that invoice.
+- **For the whole center.** **Billing → History** lists every family's changes together. Filter by kind (invoices, payments, credit, refunds, payment methods, autopay, account and payers) or search by name or amount.
+
+Each entry names who did it and where it came from: a staff member on the web or in the Staff app, a parent in the Parents app, or Kinderly itself (a billing run, autopay, late fees). Entries Stripe reported, such as a bank payment clearing days later, say **Stripe**. Things that happened together, like a payment that settled one invoice and left the rest as credit, are shown as one step.
+
+Each entry that touches an invoice also shows what the invoice **still owed** right after. If an invoice has taken in more than it charged, the entry is marked **Overpaid** in red. Bank payments still waiting on the bank are marked with a clock, and declined or failed payments are shown in red. **Details** on an entry shows the rest: fees and discounts, the reason given for an edit, the lines before and after, and the Stripe reference to look up in your Stripe dashboard.
+
+Changes made before the history existed were filled in from your records. They show what happened and when, but are marked **Recorded before this history began**, because who made them wasn't kept. Hand edits to invoices are the exception and still show who made them.
 
 ## Tax statements
 

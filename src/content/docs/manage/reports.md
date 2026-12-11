@@ -29,9 +29,10 @@ The largest group. Among them:
 | **Child Attendance** | One row per child per day: first sign-in, last sign-out and hours in care, with missing sign-outs flagged. Under **Columns** you can add who signed the child in and out, and their signatures |
 | **Name-to-Face Report** | Name-to-face checks by classroom and date — who was accounted for, who was missing |
 | **Staff Attendance** | One row per staff member per day: first clock-in, last clock-out and hours, with missing punches flagged. **Columns** can add who clocked them in and out |
-| **Employee Time Card** | One person's shifts, grouped by week, with regular and overtime totals — the card you print |
+| **Employee Time Card** | One person's shifts, grouped by week, with regular and overtime totals — the card you print. Under **Columns** you can add **Shift**, the label of the scheduled shift each one was (from [Scheduling](/manage/scheduling/)) |
 | **Payroll Hours** | One line per person for a pay period — regular, overtime and PTO hours, with anything that needs checking flagged |
 | **Schedule Adherence** | Actual staff clock times against scheduled shifts, discrepancies flagged |
+| **Hours by Shift** | For each shift label (Opening, Transportation...), the hours the schedule planned against the hours people clocked. Clocked time with nothing scheduled is its own **Not scheduled** line. Click a shift to see who worked it, or **Expand all**; printed and exported copies always list everyone |
 | **Child Schedule Adherence** | Each child's attendance against their weekly schedule — absences, unscheduled days, off-schedule arrivals |
 | **Late Pickup** | Children signed out after close |
 

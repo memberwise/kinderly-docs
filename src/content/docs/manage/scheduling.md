@@ -11,17 +11,28 @@ sidebar:
 
 ## Staff scheduling
 
-A week grid, staff down the side and days across the top. Each staff member shows their role and classroom.
+A week grid, staff down the side and days across the top. Each staff member shows their role, classroom and hours this week. With a max set on their profile, a bar fills toward it and turns amber past it. Shifts are colored by classroom, with a key under the grid, and weekends are shaded.
 
-- Hover a cell for a quick add.
-- Click cells to select several days, then create shifts for all of them at once.
-- Each cell offers **Shift** or **Time Off**.
-- **Today** returns to the current week; the arrows move between weeks.
+- Hover a cell for a quick add: **+** for a shift, the calendar icon for time off.
+- **Today** returns to the current week; the arrows (or **[** and **]**) move between weeks.
 - **Find a staff member** and the classroom filter narrow the grid. The classroom filter keeps anyone whose own room it is, or who has a shift there that week.
-- **Drag** a shift to another day or another person to move it. Hold **Ctrl**, **⌘** or **Alt** while you drop to copy it instead.
-- The copy icon on a shift puts it on a clipboard. Then **Paste** from any cell's hover, or select several cells and paste into all of them at once. **Esc** clears the selection and the clipboard.
-- Moves, deletes, copies and clears all offer **Undo** for a few seconds afterward.
+- **Comfortable** shows each shift's label and room; **Compact** fits more people on screen. The grid remembers your choice.
+- Changes show on the grid straight away and save in the background. A shift that's still saving is faded. If a save fails, the grid goes back to how it was and says so.
 - The **Day totals** row along the bottom shows how many people are on each day, their hours, and whether ratio is covered.
+
+### Selecting and bulk changes
+
+Select any cells, across people and days, then act on them all at once from the bar at the bottom of the screen or by right-clicking.
+
+- **Click** a cell to select it, and again to unselect it. **Drag** across cells to select a block.
+- **Shift-click** selects everything between the last cell you clicked and this one.
+- Click a **day** at the top to select it for everyone shown. Click the box by a **name** to select their week. Shift-click either one for a range. The box at the top left selects everything.
+- With cells selected: **New shifts** adds the same shift to every one of them, even across several people. **Edit** changes the times, room, label or note of every selected shift, and only the parts you switch on. **Copy**, **Paste**, **Time off** (one person) and **Delete** do what they say.
+- **Copy** keeps the shape of what you copied. Copy Monday to Wednesday for two people, select one cell, and paste: the same three days for two people land starting there. One copied shift pastes into every selected cell. A shift that's already in a cell isn't doubled.
+- **Drag** a shift to another day or another person to move it. Hold **Ctrl**, **⌘** or **Alt** while you drop to copy it instead.
+- Moves, edits, deletes, pastes and clears all offer **Undo** for a few seconds afterward (or **Ctrl+Z**).
+
+Click the grid first, then use the keyboard: the arrows move, **Shift** with an arrow extends the selection, **Space** selects, **Enter** adds a shift, **E** edits, **O** adds time off, **Ctrl+C**, **Ctrl+X** and **Ctrl+V** copy, cut and paste (**⌘** on a Mac), and **Delete** removes. **Esc** clears the selection, then the copied shifts. Press **?** or choose **Shortcuts** for the full list.
 
 ### The Week menu
 
@@ -33,6 +44,8 @@ A week grid, staff down the side and days across the top. Each staff member show
 - **Clear this week's shifts** removes every shift for the people shown (time off stays). Undo puts them back.
 
 **Send to staff** sends everyone with a shift that week a notification with their shift count and hours. Use it once the week is settled.
+
+Once a week has been sent, changing or removing someone's shift in it tells that person: a moved, retimed or deleted shift, a different room, or a shift given to someone else. Several changes at once arrive as one notification. Shifts you add after sending don't notify anyone, so send the week again to let people know. Nobody is told about a shift that's already past, or about a change they made to their own shift. Turn this off with **Shift change alerts** under [App settings](/manage/settings/).
 
 ### Things to check
 
@@ -55,7 +68,7 @@ Clear **Short of ratio** and the red items in **Things to check**, then **Send t
 :::
 
 :::tip[Select the whole week, then create once]
-For someone on a fixed pattern, click all five cells and create the shift in one go rather than five times. Multi-select is the difference between scheduling a team in minutes and in half an hour.
+For someone on a fixed pattern, drag across all five days and create the shift in one go rather than five times. Or click Monday's column, Shift-click Friday's, and give the whole room the same shift. Multi-select is the difference between scheduling a team in minutes and in half an hour.
 :::
 
 ### Out by ratio

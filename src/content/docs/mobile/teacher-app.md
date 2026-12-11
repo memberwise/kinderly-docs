@@ -18,7 +18,7 @@ Clock-in is per day. If you forgot to clock out yesterday, the app shows you as 
 
 ### Requiring the kiosk
 
-A center can switch off clocking in from personal phones under **Manage → Settings → App Settings → Teacher App → Staff clock in / out from the app**. With it off, the app still shows whether you're clocked in, but the button is replaced by "Clock in at the kiosk", and staff clock in and out on the center's shared **Kiosk Mode** device instead.
+Whether staff can clock in from their personal phones is set center-wide under **Manage → Settings → App Settings → Teacher App → Allow all staff to clock in / out from their phone**, and for one person under **Clock in from phone** on the **App Access** tab of their staff record. A person's own setting wins over the center's; without one, they follow it. When it's off for you, the app still shows whether you're clocked in, but the button is replaced by "Clock in at the kiosk", and staff clock in and out on the center's shared **Kiosk Mode** device instead.
 
 ### Recent ins and outs at the kiosk
 
@@ -98,6 +98,7 @@ The tag takes a second in the moment and is far more accurate than trying to rem
 ![The Schedule screen: Friday's shifts for everyone, yours marked You, an out-by-ratio shift, the Edit schedule button and Request Time Off](../../../assets/screenshots/mobile-teacher-schedule.png)
 
 - See your shifts for the current week. A shift whose out time shows as **Ratio** has no set finish: you may be sent home once you're not needed for ratio, and no later than the time shown underneath.
+- Once your director sends you a week, you're notified if one of your shifts in it is changed or removed. Tapping the notification opens your schedule.
 - Submit a PTO request. Directors whose role can edit staff are notified, and you're notified of their answer.
 - Cancel a pending PTO request.
 
