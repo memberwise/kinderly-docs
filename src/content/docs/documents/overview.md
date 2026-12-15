@@ -28,7 +28,13 @@ Three buttons at the top of the library:
 
 - **Add Document** — upload a file from your computer.
 - **New Folder** — create a folder to organize into.
-- **New Blank PDF** — start an empty PDF you can build up with fields, without needing a source file at all.
+- **Start from template** — pick one of Kinderly's ready-made forms and add it to the folder you're in. The arrow beside it has **New Blank PDF**, an empty PDF you can build up with fields, without needing a source file at all.
+
+### Starting from a template
+
+**Start from template** shows the same free forms as [mykinderly.com/templates](https://www.mykinderly.com/templates/), grouped the same way: incident reports and medication logs, daily reports and sign-in sheets, enrollment forms and receipts, and staff schedules, timesheets and trackers. Click one to see its name below, change the name if you like, and choose **Add to Documents**. Double-click a form to add it straight away under its own name.
+
+Each one is a fillable PDF, so its fields are already in place: put it in a packet or a share as it is, or open it to move, add or remove fields. Each form has a short line at the bottom saying where it came from, and a reminder to check it against your state's licensing rules. Kinderly never replaces a document that's already there: if the folder has one with that name, choose another.
 
 You can also **drag and drop** files straight onto the library.
 

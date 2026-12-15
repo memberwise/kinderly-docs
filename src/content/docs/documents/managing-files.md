@@ -43,7 +43,7 @@ The library works the way the file browser on your computer does:
 - **Click** to select. Click again to deselect. Ctrl-click (⌘-click on a Mac) picks out several.
 - **Double-click** to open — a file in the [viewer](/documents/viewer/), a folder into its contents.
 - **Right-click** a file or folder for its options, right where your pointer is — the same list as the **⋮** button at the end of the row.
-- **Right-click empty space** for **New Folder**, **Add Document** and **New Blank PDF**, without going back up to the toolbar. Whatever you make lands in the folder you're looking at.
+- **Right-click empty space** for **New Folder**, **Add Document**, **Start from template** and **New Blank PDF**, without going back up to the toolbar. Whatever you make lands in the folder you're looking at.
 
 Click a file to select it. A bar appears with actions that work on everything you've selected:
 

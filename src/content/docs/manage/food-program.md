@@ -307,6 +307,8 @@ on the day and expensive to fix at review. None of them need setting up.
 
 All four also appear in the [notification bell](/getting-started/notifications/) for
 everyone on your team who uses Kinderly on the web, under **Food program (CACFP)**.
+To stop getting them yourself, turn that category off in **Settings → Notifications**:
+it turns off the bell, the pushes and the email to your address. Co-workers keep theirs.
 
 A few details worth knowing:
 

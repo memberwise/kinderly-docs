@@ -64,7 +64,7 @@ Payments you record yourself, such as cash, a check, or account credit, don't cr
 
 ## Choosing what shows up
 
-Go to **Settings → Notifications**, or click the gear at the top of the bell's panel, and turn any of the categories above on or off. Your choices are **just for you**: turning off payment notifications doesn't turn them off for a co-director. If you turn a category back on, notifications from the past 60 days in that category reappear.
+Go to **Settings → Notifications**, or click the gear at the top of the bell's panel, and turn any of the categories above on or off. Turning one off stops it **everywhere**: the bell, push notifications from the Kinderly Staff app, and email. Your choices are **just for you**: turning off payment notifications doesn't turn them off for a co-director. If you turn a category back on, notifications from the past 60 days in that category reappear.
 
 Two settings that affect the whole center live elsewhere, under **Manage → Settings → App settings**:
 
@@ -95,6 +95,12 @@ Directors signed in to the **Kinderly Staff** app also get a push notification f
 | A child's name, with **Out**, **Late** or **Pickup** | From families (also the teachers in the child's room, and only people who can see that child's classroom) |
 | **Ready to review** / **Ellie couldn't read your…** | The scan (only the person who started it) |
 
-These pushes **follow the categories you've turned off here**: turn off **New leads** and you won't get inquiry pushes either. Pushes also appear in the app's own notification list, so one you swiped away is still there. Out-of-ratio alerts are pushed separately, as set under **App settings**.
+The app also pushes **out-of-ratio alerts**, **food program alerts**, **parent messages** and **integration problems**. Who gets out-of-ratio alerts is set under **App settings**.
 
-Kinderly's emails are separate from both, and turning a category off here doesn't change them.
+All of these pushes **follow the categories you've turned off**: turn off **New leads** and you won't get inquiry pushes, or the email when a card is assigned to you. Pushes also appear in the app's own notification list, so one you swiped away is still there.
+
+## Email
+
+Alert emails follow your categories too, including the weekly eligibility form and classroom move emails when they go to your address. If one of those is sent to a shared address that isn't anyone's Kinderly login, such as an office inbox, it keeps arriving there whatever each person has turned off.
+
+Emails that have no category, such as grant deadlines, budget alerts and scheduled reports, aren't affected.
